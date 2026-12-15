@@ -1,0 +1,126 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #14120c;
+      overflow: hidden;
+      font-family: 'Montserrat', sans-serif;
+    }
+    .sc03-bg-wrap {
+      position: absolute;
+      inset: -34px;
+      transform-origin: 45% 40%;
+    }
+    .sc03-bg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .sc03-tint {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 46% 42%, rgba(56, 189, 248, 0.22) 0%, rgba(15, 23, 42, 0.56) 72%);
+    }
+    .sc03-thor {
+      position: absolute;
+      left: 560px;
+      top: 120px;
+      width: 780px;
+      height: auto;
+      transform-origin: 50% 60%;
+    }
+    .sc03-bolt {
+      position: absolute;
+      left: 1120px;
+      top: 40px;
+      width: 340px;
+      height: 340px;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .sc03-sub-box {
+      position: absolute;
+      left: 200px;
+      right: 200px;
+      bottom: 84px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .sc03-sub {
+      background: rgba(12, 10, 9, 0.86);
+      border: 2px solid rgba(56, 189, 248, 0.55);
+      border-radius: 16px;
+      padding: 16px 32px;
+      color: #f8fafc;
+      font-size: 34px;
+      font-weight: 700;
+      text-align: center;
+      line-height: 1.32;
+      opacity: 0;
+    }
+    .sc03-tag {
+      color: #38bdf8;
+      font-weight: 800;
+      margin-right: 10px;
+    }
+  </style>
+
+  <div id="root" data-composition-id="ch2_sc03" data-width="1920" data-height="1080">
+    <div id="ch2-sc03-scene" class="clip" data-start="0" data-duration="20" style="position:absolute; inset:0;">
+      <div id="ch2-sc03-bg" class="sc03-bg-wrap" data-layout-allow-overflow>
+        <img class="sc03-bg" src="assets/images/ch2_sc01_forest.jpg" alt="Forest" />
+      </div>
+      <div class="sc03-tint"></div>
+
+      <img id="ch2-sc03-thor" class="sc03-thor" src="assets/images/CHAR_002_thor_cutout.png" alt="Thor Hero" />
+
+      <svg id="ch2-sc03-bolt" class="sc03-bolt" viewBox="0 0 340 340" fill="none">
+        <polyline points="200,10 145,110 210,125 115,245 160,150 95,135" stroke="#7dd3fc" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+        <polyline points="260,30 220,120 275,140 190,260" stroke="#e0f2fe" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+      </svg>
+
+      <div class="sc03-sub-box">
+        <div id="ch2-p-sub1" class="sc03-sub">
+          <span class="sc03-tag">THOR:</span>I left for five minutes to do school drop-off, and the universe caught on fire again!
+        </div>
+        <div id="ch2-p-sub2" class="sc03-sub" style="position:absolute;">
+          <span class="sc03-tag">THOR:</span>Lend me the strength of the Allfathers... and maybe some ibuprofen...
+        </div>
+        <div id="ch2-p-sub3" class="sc03-sub" style="position:absolute;">
+          <span class="sc03-tag">THOR:</span>...so I can return home not as a warrior, but as the fun dad who remembers snack time.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#ch2-sc03-scene", { opacity: 0 }, { opacity: 1, duration: 0.45 }, 0);
+    tl.fromTo("#ch2-sc03-bg", { scale: 1.12 }, { scale: 1.24, duration: 20, ease: "power1.inOut" }, 0);
+    tl.fromTo("#ch2-sc03-thor", { scale: 0.94, y: 24 }, { scale: 1.08, y: -18, duration: 20, ease: "power1.inOut" }, 0);
+
+    // Subtitles synced to thor_line2.mp3 starting at local t=1.2
+    tl.fromTo("#ch2-p-sub1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.25 }, 1.2);
+    tl.fromTo("#ch2-p-sub1", { opacity: 1 }, { opacity: 0, duration: 0.25, immediateRender: false }, 6.3);
+
+    tl.fromTo("#ch2-p-sub2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.25 }, 6.5);
+    tl.fromTo("#ch2-p-sub2", { opacity: 1 }, { opacity: 0, duration: 0.25, immediateRender: false }, 11.2);
+
+    tl.fromTo("#ch2-p-sub3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.25 }, 11.4);
+    tl.fromTo("#ch2-p-sub3", { opacity: 1 }, { opacity: 0, duration: 0.3, immediateRender: false }, 17.5);
+
+    // Lightning surge on hammer
+    tl.fromTo("#ch2-sc03-bolt", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1.08, duration: 0.16 }, 15.8);
+    tl.fromTo("#ch2-sc03-bolt", { opacity: 1 }, { opacity: 0, duration: 0.35, immediateRender: false }, 16.05);
+    tl.fromTo("#ch2-sc03-bolt", { opacity: 0 }, { opacity: 1, duration: 0.14, immediateRender: false }, 17.2);
+    tl.fromTo("#ch2-sc03-bolt", { opacity: 1 }, { opacity: 0, duration: 0.4, immediateRender: false }, 17.45);
+
+    tl.fromTo("#ch2-sc03-scene", { opacity: 1 }, { opacity: 0, duration: 0.6, immediateRender: false }, 19.4);
+
+    window.__timelines["ch2_sc03"] = tl;
+  </script>
+</template>

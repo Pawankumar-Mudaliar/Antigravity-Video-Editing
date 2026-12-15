@@ -1,0 +1,122 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #140f0a;
+      overflow: hidden;
+    }
+    .sc01-bg-wrap {
+      position: absolute;
+      inset: -40px;
+      transform-origin: 48% 54%;
+    }
+    .sc01-bg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .sc01-windmill {
+      position: absolute;
+      left: 110px;
+      top: 170px;
+      width: 340px;
+      height: 540px;
+      pointer-events: none;
+    }
+    .sc01-blades {
+      transform-origin: 170px 140px;
+    }
+    .sc01-sun-veil {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 80% 18%, rgba(255, 224, 150, 0.22) 0%, transparent 56%);
+      pointer-events: none;
+    }
+    .sc01-smoke {
+      position: absolute;
+      left: 840px;
+      top: 185px;
+      width: 120px;
+      height: 180px;
+      pointer-events: none;
+    }
+    .sc01-mote {
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: rgba(255, 238, 178, 0.72);
+      filter: blur(1px);
+    }
+  </style>
+
+  <div id="root" data-composition-id="sc01" data-width="1920" data-height="1080">
+    <div id="sc01-scene" class="clip" data-start="0" data-duration="11" style="position:absolute; inset:0;">
+      <div id="sc01-cam" class="sc01-bg-wrap">
+        <img class="sc01-bg" src="assets/images/bg_farmhouse_landscape.jpg" alt="Farmhouse" />
+
+        <!-- Cartoon Windmill Tower + Rotating Blades -->
+        <svg class="sc01-windmill" viewBox="0 0 340 540" fill="none">
+          <path d="M150 150 L96 520 L118 520 L166 150 Z" fill="#5e5348" stroke="#2c241d" stroke-width="4" />
+          <path d="M190 150 L244 520 L222 520 L174 150 Z" fill="#4b4138" stroke="#2c241d" stroke-width="4" />
+          <path d="M132 270 L208 270 M116 370 L224 370 M103 460 L237 460" stroke="#2c241d" stroke-width="5" />
+          <path d="M136 270 L216 370 M204 270 L124 370 M120 370 L230 460 M220 370 L110 460" stroke="#3c332b" stroke-width="3" />
+          <g id="sc01-blades" class="sc01-blades">
+            <circle cx="170" cy="140" r="14" fill="#8f8578" stroke="#2c241d" stroke-width="4" />
+            <g id="blade-arm-0">
+              <line x1="170" y1="140" x2="170" y2="18" stroke="#2c241d" stroke-width="5" />
+              <polygon points="170,22 198,28 190,114 170,110" fill="#cbd5e1" stroke="#2c241d" stroke-width="3" />
+            </g>
+            <g transform="rotate(60 170 140)">
+              <line x1="170" y1="140" x2="170" y2="18" stroke="#2c241d" stroke-width="5" />
+              <polygon points="170,22 198,28 190,114 170,110" fill="#b8c4d0" stroke="#2c241d" stroke-width="3" />
+            </g>
+            <g transform="rotate(120 170 140)">
+              <line x1="170" y1="140" x2="170" y2="18" stroke="#2c241d" stroke-width="5" />
+              <polygon points="170,22 198,28 190,114 170,110" fill="#cbd5e1" stroke="#2c241d" stroke-width="3" />
+            </g>
+            <g transform="rotate(180 170 140)">
+              <line x1="170" y1="140" x2="170" y2="18" stroke="#2c241d" stroke-width="5" />
+              <polygon points="170,22 198,28 190,114 170,110" fill="#b8c4d0" stroke="#2c241d" stroke-width="3" />
+            </g>
+            <g transform="rotate(240 170 140)">
+              <line x1="170" y1="140" x2="170" y2="18" stroke="#2c241d" stroke-width="5" />
+              <polygon points="170,22 198,28 190,114 170,110" fill="#cbd5e1" stroke="#2c241d" stroke-width="3" />
+            </g>
+            <g transform="rotate(300 170 140)">
+              <line x1="170" y1="140" x2="170" y2="18" stroke="#2c241d" stroke-width="5" />
+              <polygon points="170,22 198,28 190,114 170,110" fill="#b8c4d0" stroke="#2c241d" stroke-width="3" />
+            </g>
+            <circle cx="170" cy="140" r="8" fill="#d97706" stroke="#2c241d" stroke-width="3" />
+          </g>
+        </svg>
+      </div>
+
+      <div id="sc01-sun" class="sc01-sun-veil"></div>
+      <div id="mote1" class="sc01-mote" style="left:420px; top:380px;"></div>
+      <div id="mote2" class="sc01-mote" style="left:1180px; top:260px;"></div>
+      <div id="mote3" class="sc01-mote" style="left:1520px; top:510px;"></div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#sc01-scene", { opacity: 0 }, { opacity: 1, duration: 0.9, ease: "power2.out" }, 0);
+    tl.fromTo(
+      "#sc01-cam",
+      { scale: 1.0, x: -18, y: 12 },
+      { scale: 1.12, x: 18, y: -14, duration: 11, ease: "power1.inOut" },
+      0
+    );
+    tl.fromTo("#sc01-blades", { rotation: 0 }, { rotation: 360, duration: 11, ease: "none" }, 0);
+    tl.fromTo("#mote1", { y: 0, opacity: 0.2 }, { y: -90, opacity: 0.85, duration: 11, ease: "sine.inOut" }, 0);
+    tl.fromTo("#mote2", { y: 20, opacity: 0.3 }, { y: -70, opacity: 0.9, duration: 11, ease: "sine.inOut" }, 0);
+    tl.fromTo("#mote3", { y: -10, opacity: 0.2 }, { y: -110, opacity: 0.75, duration: 11, ease: "sine.inOut" }, 0);
+    tl.fromTo("#sc01-scene", { opacity: 1 }, { opacity: 0, duration: 0.45, ease: "power2.in", immediateRender: false }, 10.55);
+
+    window.__timelines["sc01"] = tl;
+  </script>
+</template>

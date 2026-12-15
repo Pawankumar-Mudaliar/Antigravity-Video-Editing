@@ -1,0 +1,95 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #070609;
+      overflow: hidden;
+      font-family: 'Montserrat', sans-serif;
+    }
+    .ch3-cam {
+      position: absolute;
+      inset: -30px;
+      transform-origin: 50% 45%;
+    }
+    .ch3-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .ch3-plaque {
+      position: absolute;
+      left: 160px;
+      bottom: 180px;
+      width: 440px;
+      padding: 18px 26px;
+      background: linear-gradient(135deg, #64748b 0%, #334155 100%);
+      border: 5px solid #0f172a;
+      border-radius: 14px;
+      color: #e2e8f0;
+      font-family: 'Oswald', sans-serif;
+      font-size: 24px;
+      letter-spacing: 0.1em;
+      text-align: center;
+      transform: rotate(-7deg);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.7);
+      opacity: 0;
+    }
+    .ch3-sub-box {
+      position: absolute;
+      left: 200px;
+      right: 200px;
+      bottom: 84px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .ch3-sub {
+      background: rgba(12, 10, 9, 0.86);
+      border: 2px solid rgba(248, 113, 113, 0.55);
+      border-radius: 16px;
+      padding: 16px 30px;
+      color: #f8fafc;
+      font-size: 34px;
+      font-weight: 700;
+      text-align: center;
+      line-height: 1.32;
+      opacity: 0;
+    }
+    .ch3-tag { color: #f87171; font-weight: 800; margin-right: 10px; }
+  </style>
+
+  <div id="root" data-composition-id="ch3_sc01" data-width="1920" data-height="1080">
+    <div id="ch3-sc01-scene" class="clip" data-start="0" data-duration="12" style="position:absolute; inset:0;">
+      <div id="ch3-sc01-cam" class="ch3-cam" data-layout-allow-overflow>
+        <img class="ch3-img" src="assets/images/ch3_sc01_mansion_hall.jpg" alt="Xavier Mansion Hall" />
+      </div>
+
+      <div id="ch3-plaque" class="ch3-plaque">
+        XAVIER'S SCHOOL FOR GIFTED YOUNGSTERS
+      </div>
+
+      <div class="ch3-sub-box">
+        <div id="ch3-sub-vo" class="ch3-sub">
+          <span class="ch3-tag">MAGNETO (VO):</span>Death comes for us all. Mostly because nobody here reads the safety manual.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ch3-sc01-scene", { opacity: 0 }, { opacity: 1, duration: 0.7 }, 0);
+    tl.fromTo("#ch3-sc01-cam", { scale: 1.0, y: 12 }, { scale: 1.14, y: -14, duration: 12, ease: "power1.inOut" }, 0);
+
+    tl.fromTo("#ch3-plaque", { opacity: 0, y: 20 }, { opacity: 0.92, y: 0, duration: 0.7 }, 1.6);
+    tl.fromTo("#ch3-plaque", { opacity: 0.92 }, { opacity: 0, duration: 0.5, immediateRender: false }, 10.8);
+
+    tl.fromTo("#ch3-sub-vo", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.25 }, 2.0);
+    tl.fromTo("#ch3-sub-vo", { opacity: 1 }, { opacity: 0, duration: 0.3, immediateRender: false }, 6.8);
+
+    tl.fromTo("#ch3-sc01-scene", { opacity: 1 }, { opacity: 0, duration: 0.45, immediateRender: false }, 11.55);
+    window.__timelines["ch3_sc01"] = tl;
+  </script>
+</template>

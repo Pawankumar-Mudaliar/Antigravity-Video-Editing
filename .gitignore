@@ -1,0 +1,29 @@
+# Secrets (never commit API keys)
+.env
+.env.*
+!.env.example
+.agents/skills/video-use/.env
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Node & OS files
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Local footage, intermediate edits & renders
+clip.mp4
+reel.mp4
+*.mp4
+*.mov
+*.mkv
+*.srt
+edit/
+transcripts/
+animations/
+verify/

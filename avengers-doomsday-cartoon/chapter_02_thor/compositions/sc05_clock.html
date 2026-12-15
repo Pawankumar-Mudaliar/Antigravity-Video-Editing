@@ -1,0 +1,139 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #020806;
+      overflow: hidden;
+      font-family: 'Space Mono', monospace;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .vault-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse at 50% 24%, rgba(52, 211, 153, 0.34) 0%, rgba(6, 78, 59, 0.22) 34%, rgba(2, 8, 6, 0.96) 72%),
+        linear-gradient(180deg, #04150e 0%, #010504 100%);
+    }
+    .vault-beam-left,
+    .vault-beam-right {
+      position: absolute;
+      top: -120px;
+      width: 420px;
+      height: 1200px;
+      background: linear-gradient(180deg, rgba(110, 231, 183, 0.28) 0%, rgba(16, 185, 129, 0.03) 85%, transparent 100%);
+      filter: blur(12px);
+      transform-origin: 50% 0%;
+    }
+    .vault-beam-left { left: 600px; transform: rotate(16deg); }
+    .vault-beam-right { right: 600px; transform: rotate(-16deg); }
+    .vault-pillar-left,
+    .vault-pillar-right {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 240px;
+      background: linear-gradient(90deg, #020504 0%, #071710 60%, #020504 100%);
+    }
+    .vault-pillar-left { left: 160px; }
+    .vault-pillar-right { right: 160px; }
+    .vault-ring {
+      position: absolute;
+      width: 680px;
+      height: 680px;
+      border-radius: 50%;
+      border: 2px dashed rgba(110, 231, 183, 0.18);
+    }
+    .vault-center {
+      position: relative;
+      z-index: 4;
+      width: 1320px;
+      height: 360px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .ch2-c-date {
+      position: absolute;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 46px;
+      font-weight: 600;
+      letter-spacing: 0.34em;
+      color: #d1fae5;
+      text-shadow: 0 0 24px rgba(52, 211, 153, 0.8);
+      opacity: 0;
+    }
+    .ch2-c-wrap {
+      position: absolute;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 24px;
+      opacity: 0;
+    }
+    .ch2-c-col { display: flex; flex-direction: column; align-items: center; width: 150px; }
+    .ch2-c-colon { font-size: 86px; font-weight: 700; line-height: 102px; color: #ecfdf5; text-shadow: 0 0 28px rgba(52, 211, 153, 0.9); }
+    .ch2-c-num { font-size: 86px; font-weight: 700; line-height: 102px; color: #ecfdf5; text-shadow: 0 0 32px rgba(52, 211, 153, 0.92); }
+    .ch2-c-sec-slot { position: relative; width: 150px; height: 102px; text-align: center; }
+    .ch2-c-sec-num { position: absolute; inset: 0; opacity: 0; }
+    .ch2-c-lbl { margin-top: 14px; font-family: 'Montserrat', sans-serif; font-size: 15px; font-weight: 600; letter-spacing: 0.24em; color: rgba(167, 243, 208, 0.78); }
+  </style>
+
+  <div id="root" data-composition-id="ch2_sc05" data-width="1920" data-height="1080">
+    <div class="vault-bg"></div>
+    <div id="ch2-beam-l" class="vault-beam-left" data-layout-allow-overflow></div>
+    <div id="ch2-beam-r" class="vault-beam-right" data-layout-allow-overflow></div>
+    <div class="vault-pillar-left"></div>
+    <div class="vault-pillar-right"></div>
+    <div id="ch2-ring" class="vault-ring"></div>
+
+    <div id="ch2-c-main" class="clip vault-center" data-start="0" data-duration="13.5">
+      <div id="ch2-c-date" class="ch2-c-date">DECEMBER 18 2026</div>
+      <div id="ch2-c-clock" class="ch2-c-wrap">
+        <div class="ch2-c-col"><div class="ch2-c-num">11</div><div class="ch2-c-lbl">MONTHS</div></div>
+        <div class="ch2-c-colon">:</div>
+        <div class="ch2-c-col"><div class="ch2-c-num">17</div><div class="ch2-c-lbl">DAYS</div></div>
+        <div class="ch2-c-colon">:</div>
+        <div class="ch2-c-col"><div class="ch2-c-num">14</div><div class="ch2-c-lbl">HOURS</div></div>
+        <div class="ch2-c-colon">:</div>
+        <div class="ch2-c-col"><div class="ch2-c-num">59</div><div class="ch2-c-lbl">MINUTES</div></div>
+        <div class="ch2-c-colon">:</div>
+        <div class="ch2-c-col">
+          <div class="ch2-c-num ch2-c-sec-slot">
+            <span id="c2-59" class="ch2-c-sec-num">59</span>
+            <span id="c2-58" class="ch2-c-sec-num">58</span>
+            <span id="c2-57" class="ch2-c-sec-num">57</span>
+            <span id="c2-56" class="ch2-c-sec-num">56</span>
+            <span id="c2-55" class="ch2-c-sec-num">55</span>
+            <span id="c2-54" class="ch2-c-sec-num">54</span>
+            <span id="c2-53" class="ch2-c-sec-num">53</span>
+            <span id="c2-52" class="ch2-c-sec-num">52</span>
+            <span id="c2-51" class="ch2-c-sec-num">51</span>
+            <span id="c2-50" class="ch2-c-sec-num">50</span>
+          </div>
+          <div class="ch2-c-lbl">SECONDS</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ch2-ring", { rotation: 0 }, { rotation: 28, duration: 13.5, ease: "none" }, 0);
+    tl.fromTo("#ch2-c-date", { opacity: 0 }, { opacity: 1, duration: 0.7 }, 0.3);
+    tl.fromTo("#ch2-c-date", { opacity: 1 }, { opacity: 0, duration: 0.4, immediateRender: false }, 3.1);
+    tl.fromTo("#ch2-c-clock", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 3.5);
+    ["59","58","57","56","55","54","53","52","51","50"].forEach((n, idx) => {
+      const t = 3.5 + idx;
+      tl.fromTo(`#c2-${n}`, { opacity: 0 }, { opacity: 1, duration: 0.001 }, t - 0.01);
+      if (idx < 9) {
+        tl.fromTo(`#c2-${n}`, { opacity: 1 }, { opacity: 0, duration: 0.001, immediateRender: false }, t + 0.99);
+      }
+    });
+    tl.fromTo("#ch2-c-main", { opacity: 1 }, { opacity: 0, duration: 0.65, immediateRender: false }, 12.8);
+    window.__timelines["ch2_sc05"] = tl;
+  </script>
+</template>

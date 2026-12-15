@@ -1,0 +1,226 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #1d140d;
+      overflow: hidden;
+      font-family: 'Outfit', sans-serif;
+    }
+    .sc03-cam {
+      position: absolute;
+      inset: -24px;
+      transform-origin: 50% 58%;
+    }
+    .sc03-wall {
+      position: absolute;
+      inset: 0 0 340px 0;
+      background: linear-gradient(180deg, #ead7bd 0%, #cfb28c 100%);
+    }
+    .sc03-trim {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 340px;
+      height: 28px;
+      background: #7c5234;
+      border-top: 4px solid #2b1a0f;
+      border-bottom: 4px solid #2b1a0f;
+    }
+    .sc03-floor {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 340px;
+      background: repeating-linear-gradient(
+        180deg,
+        #7f4f2c 0px,
+        #7f4f2c 52px,
+        #5e381d 52px,
+        #5e381d 56px
+      );
+    }
+    .sc03-frame {
+      position: absolute;
+      top: 130px;
+      width: 210px;
+      height: 260px;
+      background: #f5ebd6;
+      border: 14px solid #6b3e22;
+      outline: 4px solid #2b1a0f;
+      box-shadow: 0 10px 20px rgba(28, 17, 9, 0.25);
+    }
+    .sc03-frame-inner {
+      position: absolute;
+      inset: 14px;
+      background: linear-gradient(180deg, #93c5fd 0%, #fde68a 65%, #4d7c0f 66%, #3f6212 100%);
+      border: 3px solid #2b1a0f;
+    }
+    .sc03-sunbeam {
+      position: absolute;
+      left: -120px;
+      top: -120px;
+      width: 1120px;
+      height: 1280px;
+      background: linear-gradient(115deg, rgba(255, 232, 165, 0.34) 0%, rgba(255, 224, 150, 0.04) 75%, transparent 100%);
+      transform: skewX(-18deg);
+      pointer-events: none;
+    }
+    .sc03-stage {
+      position: absolute;
+      left: 50%;
+      top: 56%;
+      width: 1020px;
+      height: 680px;
+      margin-left: -510px;
+      margin-top: -340px;
+    }
+    .sc03-note {
+      position: absolute;
+      left: 580px;
+      top: 330px;
+      width: 260px;
+      padding: 20px 22px;
+      background: #fef08a;
+      border: 4px solid #292524;
+      box-shadow: 0 10px 0 rgba(28, 25, 23, 0.4);
+      color: #1c1917;
+      font-size: 26px;
+      font-weight: 800;
+      line-height: 1.22;
+      text-align: center;
+      transform-origin: 50% 20%;
+      opacity: 0;
+    }
+    .sc03-note-tape {
+      position: absolute;
+      left: 94px;
+      top: -14px;
+      width: 68px;
+      height: 24px;
+      background: rgba(255, 255, 255, 0.65);
+      border: 2px solid #57534e;
+    }
+  </style>
+
+  <div id="root" data-composition-id="sc03" data-width="1920" data-height="1080">
+    <div id="sc03-scene" class="clip" data-start="0" data-duration="13.1" style="position:absolute; inset:0;">
+      <div id="sc03-cam" class="sc03-cam">
+        <div class="sc03-wall">
+          <div class="sc03-frame" style="left: 250px;">
+            <div class="sc03-frame-inner"></div>
+          </div>
+          <div class="sc03-frame" style="right: 250px;">
+            <div class="sc03-frame-inner"></div>
+          </div>
+        </div>
+        <div class="sc03-trim"></div>
+        <div class="sc03-floor"></div>
+        <div class="sc03-sunbeam"></div>
+
+        <div class="sc03-stage">
+          <svg viewBox="0 0 1020 680" width="1020" height="680" fill="none">
+            <!-- Shadow under trunk -->
+            <ellipse cx="510" cy="610" rx="400" ry="38" fill="rgba(20,12,6,0.45)" />
+
+            <!-- Open Trunk Interior Back -->
+            <rect x="170" y="290" width="680" height="80" rx="8" fill="#3a2314" stroke="#1c1109" stroke-width="6" />
+
+            <!-- Folded Suit & Shield dropping into trunk -->
+            <g id="sc03-gear">
+              <!-- Folded Navy & Red Hero Suit -->
+              <rect x="235" y="248" width="320" height="118" rx="14" fill="#1e40af" stroke="#171717" stroke-width="5" />
+              <rect x="255" y="314" width="280" height="44" rx="6" fill="#dc2626" stroke="#171717" stroke-width="4" />
+              <rect x="305" y="314" width="48" height="44" fill="#f8fafc" stroke="#171717" stroke-width="3" />
+              <rect x="435" y="314" width="48" height="44" fill="#f8fafc" stroke="#171717" stroke-width="3" />
+              <!-- White Star on Chest -->
+              <polygon
+                points="395,256 406,281 434,281 411,297 420,322 395,307 370,322 379,297 356,281 384,281"
+                fill="#f8fafc"
+                stroke="#171717"
+                stroke-width="3"
+              />
+              <!-- Classic Round Shield -->
+              <g transform="translate(650, 290)">
+                <ellipse cx="0" cy="0" rx="124" ry="86" fill="#dc2626" stroke="#171717" stroke-width="6" />
+                <ellipse cx="0" cy="0" rx="94" ry="64" fill="#f8fafc" stroke="#171717" stroke-width="4" />
+                <ellipse cx="0" cy="0" rx="64" ry="44" fill="#dc2626" stroke="#171717" stroke-width="4" />
+                <ellipse cx="0" cy="0" rx="36" ry="25" fill="#1d4ed8" stroke="#171717" stroke-width="4" />
+                <polygon
+                  points="0,-20 6,-6 21,-6 9,3 14,17 0,9 -14,17 -9,3 -21,-6 -6,-6"
+                  fill="#f8fafc"
+                  stroke="#171717"
+                  stroke-width="2"
+                />
+              </g>
+            </g>
+
+            <!-- Trunk Base Box -->
+            <rect x="150" y="346" width="720" height="250" rx="16" fill="#6b3e22" stroke="#1c1109" stroke-width="7" />
+            <line x1="154" y1="425" x2="866" y2="425" stroke="#4a2914" stroke-width="5" />
+            <line x1="154" y1="510" x2="866" y2="510" stroke="#4a2914" stroke-width="5" />
+            <!-- Leather Straps -->
+            <rect x="270" y="346" width="44" height="250" fill="#3f2312" stroke="#1c1109" stroke-width="5" />
+            <rect x="706" y="346" width="44" height="250" fill="#3f2312" stroke="#1c1109" stroke-width="5" />
+            <!-- Brass Latches -->
+            <rect x="264" y="358" width="56" height="38" rx="6" fill="#eab308" stroke="#1c1109" stroke-width="4" />
+            <rect x="700" y="358" width="56" height="38" rx="6" fill="#eab308" stroke="#1c1109" stroke-width="4" />
+            <rect x="478" y="354" width="64" height="44" rx="8" fill="#eab308" stroke="#1c1109" stroke-width="4" />
+            <circle cx="510" cy="376" r="8" fill="#1c1109" />
+
+            <!-- Animated Trunk Lid (starts raised open, then swings shut) -->
+            <g id="sc03-lid" style="transform-origin: 510px 346px;">
+              <rect x="142" y="220" width="736" height="128" rx="22" fill="#824c2a" stroke="#1c1109" stroke-width="7" />
+              <rect x="270" y="220" width="44" height="128" fill="#3f2312" stroke="#1c1109" stroke-width="5" />
+              <rect x="706" y="220" width="44" height="128" fill="#3f2312" stroke="#1c1109" stroke-width="5" />
+              <line x1="150" y1="286" x2="870" y2="286" stroke="#5b331b" stroke-width="5" />
+            </g>
+          </svg>
+
+          <!-- Sticky Note -->
+          <div id="sc03-note" class="sc03-note">
+            <div class="sc03-note-tape"></div>
+            DO NOT OPEN<br />UNTIL RENT<br />IS DUE
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#sc03-scene", { opacity: 0 }, { opacity: 1, duration: 0.35, ease: "power2.out" }, 0);
+    tl.fromTo(
+      "#sc03-cam",
+      { scale: 1.0, y: -12 },
+      { scale: 1.14, y: 18, duration: 13.1, ease: "power1.inOut" },
+      0
+    );
+
+    // Lid starts tilted open, gear settles inside, then lid shuts
+    tl.fromTo("#sc03-lid", { scaleY: 0.32, y: -128 }, { scaleY: 0.32, y: -128, duration: 3.4 }, 0);
+    tl.fromTo("#sc03-gear", { y: -64, opacity: 1 }, { y: 40, opacity: 1, duration: 2.8, ease: "power2.inOut" }, 0.6);
+    tl.fromTo("#sc03-gear", { opacity: 1 }, { opacity: 0, duration: 0.2, immediateRender: false }, 4.6);
+
+    tl.fromTo(
+      "#sc03-lid",
+      { scaleY: 0.32, y: -128 },
+      { scaleY: 1, y: 0, duration: 0.55, ease: "bounce.out", immediateRender: false },
+      4.5
+    );
+
+    // Sticky note slaps onto trunk lid at t=6.7 (global 25.8s)
+    tl.fromTo(
+      "#sc03-note",
+      { opacity: 0, scale: 1.45, rotation: -12, y: -40 },
+      { opacity: 1, scale: 1, rotation: -4, y: 0, duration: 0.35, ease: "back.out(2.2)" },
+      6.7
+    );
+
+    tl.fromTo("#sc03-scene", { opacity: 1 }, { opacity: 0, duration: 0.45, ease: "power2.in", immediateRender: false }, 12.65);
+
+    window.__timelines["sc03"] = tl;
+  </script>
+</template>

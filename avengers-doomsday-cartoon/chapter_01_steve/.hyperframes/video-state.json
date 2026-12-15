@@ -1,0 +1,622 @@
+{
+  "version": 1,
+  "historyId": "b4a4d544-f04b-4397-ac2e-b444c91f33ea",
+  "currentRevision": "f18e9033-a7a9-46f1-bd5c-40c4fd75a59f",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "41f39587f3f57f27b0752585b841600d7536c80ec39fe29d3c5bd2c051fe8d00",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\41\\41f39587f3f57f27b0752585b841600d7536c80ec39fe29d3c5bd2c051fe8d00"
+    },
+    "CLAUDE.md": {
+      "hash": "a51de3a9cf393a2a2b9b1912982cca014ca8f01a6e957fdb073ef1c2a9ade812",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\a5\\a51de3a9cf393a2a2b9b1912982cca014ca8f01a6e957fdb073ef1c2a9ade812"
+    },
+    "assets/audio/click-soft.mp3": {
+      "hash": "075e17bdac5c13662a1c9530050e0046f81d4138e00eb3bf30427a7b4404103d",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\07\\075e17bdac5c13662a1c9530050e0046f81d4138e00eb3bf30427a7b4404103d"
+    },
+    "assets/audio/clock_ticks.mp3": {
+      "hash": "797fc505034328cbe30c028acff21a4835909224e9aae8c2b4d48e99059b2dbe",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\79\\797fc505034328cbe30c028acff21a4835909224e9aae8c2b4d48e99059b2dbe"
+    },
+    "assets/audio/glitch-1.mp3": {
+      "hash": "760b72bdaad71f83350e2ef3a9d037daf58f44855a05a6cce25d990f1ffb888a",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\76\\760b72bdaad71f83350e2ef3a9d037daf58f44855a05a6cce25d990f1ffb888a"
+    },
+    "assets/audio/impact-bass-1.mp3": {
+      "hash": "634d5eda5eb7b501aca98393a64f3815eccf24157cd1d95df55aaec1b5000bd7",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\63\\634d5eda5eb7b501aca98393a64f3815eccf24157cd1d95df55aaec1b5000bd7"
+    },
+    "assets/audio/moto_idle.mp3": {
+      "hash": "8d5d54a845aa069d0229448971ecda6fbefe1a420e9c364953b6e9e9c41c78a2",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\8d\\8d5d54a845aa069d0229448971ecda6fbefe1a420e9c364953b6e9e9c41c78a2"
+    },
+    "assets/audio/piano_bed.mp3": {
+      "hash": "4619839382b89214371ded89412fe4dc93a0a51105eb5d4e56ea26c7c08ec244",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\46\\4619839382b89214371ded89412fe4dc93a0a51105eb5d4e56ea26c7c08ec244"
+    },
+    "assets/audio/pop.mp3": {
+      "hash": "19ab7193f626ff57fdeef60b45543bac416fcbcec803cfb417abe4b271c1b352",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\19\\19ab7193f626ff57fdeef60b45543bac416fcbcec803cfb417abe4b271c1b352"
+    },
+    "assets/audio/riser.mp3": {
+      "hash": "d2f29d49f27dee7d3b25af22ffe5bebc39390cc5d5fb3b3e1c433499c77f3d1d",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\d2\\d2f29d49f27dee7d3b25af22ffe5bebc39390cc5d5fb3b3e1c433499c77f3d1d"
+    },
+    "assets/audio/steve_line.mp3": {
+      "hash": "b9b5c863e74227e269284f8d1e5df19fc52c307edc698ddf2ac19f0733aad792",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\b9\\b9b5c863e74227e269284f8d1e5df19fc52c307edc698ddf2ac19f0733aad792"
+    },
+    "assets/audio/whoosh-cinematic.mp3": {
+      "hash": "0a0f3505856fdfa84ac6b86b3c55ccd0ef1eb4ff0907d7b6934002218a73404e",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\0a\\0a0f3505856fdfa84ac6b86b3c55ccd0ef1eb4ff0907d7b6934002218a73404e"
+    },
+    "assets/audio/whoosh-short.mp3": {
+      "hash": "c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\c2\\c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30"
+    },
+    "assets/images/bg_farmhouse_landscape.jpg": {
+      "hash": "0020faeb37433e50dc3ee91cb9cd378a10192dc69cd144b19c902e52d48f65e5",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\00\\0020faeb37433e50dc3ee91cb9cd378a10192dc69cd144b19c902e52d48f65e5"
+    },
+    "assets/images/sc02_steve_motorcycle.jpg": {
+      "hash": "d586916d3ecb4760254ebfbabbe79589ac6bd26c2c856f993468d19dec6112fe",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\d5\\d586916d3ecb4760254ebfbabbe79589ac6bd26c2c856f993468d19dec6112fe"
+    },
+    "assets/images/sc04_steve_nursery_baby.jpg": {
+      "hash": "876a191bc73a5a203cb2f3a5922e5833d101030328d838ec58e75269054d9ddb",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\87\\876a191bc73a5a203cb2f3a5922e5833d101030328d838ec58e75269054d9ddb"
+    },
+    "compositions/sc01_farmhouse.html": {
+      "hash": "5a1c5d757180bce80f686c0837701b6ec67798f290a96e09572538ab33f14459",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\5a\\5a1c5d757180bce80f686c0837701b6ec67798f290a96e09572538ab33f14459"
+    },
+    "compositions/sc02_motorcycle.html": {
+      "hash": "09066cba81fe1dc5e75c65d4e36254535c05b122ced01f986b92f0637e8e7a7b",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\09\\09066cba81fe1dc5e75c65d4e36254535c05b122ced01f986b92f0637e8e7a7b"
+    },
+    "compositions/sc03_suit_trunk.html": {
+      "hash": "f072d8026a90ee0753b48b64271dc5dc3f42db27d1452841155a8f2828c6587e",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\f0\\f072d8026a90ee0753b48b64271dc5dc3f42db27d1452841155a8f2828c6587e"
+    },
+    "compositions/sc04_nursery.html": {
+      "hash": "b703de2ddb5bf6ea7dd408284cf38788619b5fdcd6f4d3f2ffed2c32f6cb67fb",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\b7\\b703de2ddb5bf6ea7dd408284cf38788619b5fdcd6f4d3f2ffed2c32f6cb67fb"
+    },
+    "compositions/sc05_title_cards.html": {
+      "hash": "b5b536e3114c109a0b37aaed9c75d736a0dcddfba6454084e55600290c376b83",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\b5\\b5b536e3114c109a0b37aaed9c75d736a0dcddfba6454084e55600290c376b83"
+    },
+    "compositions/sc06_doomsday_clock.html": {
+      "hash": "ad6b4594402af8b66540beaacaabd0ce5ffeb8164387804dd9c10832a5b6572f",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\ad\\ad6b4594402af8b66540beaacaabd0ce5ffeb8164387804dd9c10832a5b6572f"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\35\\35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "f6a81f5f49216486eb2f9dacf78ec577003cf9fbcf0709e5c6b9cc3c0facc7f6",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\f6\\f6a81f5f49216486eb2f9dacf78ec577003cf9fbcf0709e5c6b9cc3c0facc7f6"
+    },
+    "meta.json": {
+      "hash": "7a50cadf90edde989ac4e00febb4915d8b42611e1deb2acdabbe86c6373eec60",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\7a\\7a50cadf90edde989ac4e00febb4915d8b42611e1deb2acdabbe86c6373eec60"
+    },
+    "package.json": {
+      "hash": "0306273feca3b96bf5847314ad856a1491cf90cd4409d2f886f09325b1b91839",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\03\\0306273feca3b96bf5847314ad856a1491cf90cd4409d2f886f09325b1b91839"
+    },
+    "review_frames/contact-sheet.jpg": {
+      "hash": "4ac5469ee16a2fba3cf6cb169dbbdad22ab785227f4a7778b1622ae08b3ab538",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\4a\\4ac5469ee16a2fba3cf6cb169dbbdad22ab785227f4a7778b1622ae08b3ab538"
+    },
+    "review_frames/frame-00-at-5s.png": {
+      "hash": "1fb1d8b76f0215f242a0fab55628393879f936b7d93bd2cded61f4bf09a92f92",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\1f\\1fb1d8b76f0215f242a0fab55628393879f936b7d93bd2cded61f4bf09a92f92"
+    },
+    "review_frames/frame-01-at-15s.png": {
+      "hash": "eb0adc29f117ae95c1e79ea097e892924e476f940e82fe1a7798c412a97114c1",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\eb\\eb0adc29f117ae95c1e79ea097e892924e476f940e82fe1a7798c412a97114c1"
+    },
+    "review_frames/frame-02-at-27s.png": {
+      "hash": "e04b3c695896da899d857c863786e05a146999db058d626fd07b7bf23549dc5b",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\e0\\e04b3c695896da899d857c863786e05a146999db058d626fd07b7bf23549dc5b"
+    },
+    "review_frames/frame-03-at-40s.png": {
+      "hash": "7d60f5d1900f9e23ffecdb9ecb2588894f58c88c176578f3442ecb8874888537",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\7d\\7d60f5d1900f9e23ffecdb9ecb2588894f58c88c176578f3442ecb8874888537"
+    },
+    "review_frames/frame-04-at-64s.png": {
+      "hash": "f904f6ac4d6fe75e57703a857bbc9211d3e29809c26c940be0400752a98be1e7",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\f9\\f904f6ac4d6fe75e57703a857bbc9211d3e29809c26c940be0400752a98be1e7"
+    },
+    "review_frames/frame-05-at-78s.png": {
+      "hash": "f117e54e04a5184188f47e61eddf78825d23127a0bc122338c80f8182b2a2005",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\f1\\f117e54e04a5184188f47e61eddf78825d23127a0bc122338c80f8182b2a2005"
+    },
+    "review_frames/frame-06-at-83.75s.png": {
+      "hash": "7d9ca7ceccb8cf7ba21c4c0faae97e6a7a342894ba2730c12373fc2b3d65dec3",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\7d\\7d9ca7ceccb8cf7ba21c4c0faae97e6a7a342894ba2730c12373fc2b3d65dec3"
+    },
+    "review_frames_v2/frame-00-at-27s.png": {
+      "hash": "dcf006ccfff89554524d76f33fb30ec760ff7b1cab4bc9f79338427dc587d3e2",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\dc\\dcf006ccfff89554524d76f33fb30ec760ff7b1cab4bc9f79338427dc587d3e2"
+    },
+    "review_frames_v2/frame-01-at-78s.png": {
+      "hash": "5ebaf83399e3b8cc4ca723c137585e201dfbd63f8566888fea21512b2ee08b94",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\5e\\5ebaf83399e3b8cc4ca723c137585e201dfbd63f8566888fea21512b2ee08b94"
+    },
+    "review_frames_v2/frame-02-at-83.75s.png": {
+      "hash": "4bb867df856f6ec38b10dccb0c2f5404fe330d463f24f2b9fa891371bfde0209",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\4b\\4bb867df856f6ec38b10dccb0c2f5404fe330d463f24f2b9fa891371bfde0209"
+    },
+    "review_frames_v2/contact-sheet.jpg": {
+      "hash": "1b1433689ddd772d37262866aa2cd101757037ecba0c06659e16ac6742d35133",
+      "content": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\1b\\1b1433689ddd772d37262866aa2cd101757037ecba0c06659e16ac6742d35133"
+    }
+  },
+  "revisions": {
+    "fb7c94ff-c704-4e40-9d7d-efa67aa7646f": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797328873026,
+      "endedAt": 1797328873065,
+      "files": {
+        "compositions/sc01_farmhouse.html": {
+          "before": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\b8\\b89881f80d5ad243453a4ec9bf4039f5c1647ac867b7cef255b0077cdeca62e6",
+          "after": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\5a\\5a1c5d757180bce80f686c0837701b6ec67798f290a96e09572538ab33f14459"
+        },
+        "compositions/sc02_motorcycle.html": {
+          "before": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\f4\\f4dc0e0e7e145b78b5c808f6c4c2b405acbce1a6e9b0dcbef061903b95513a8b",
+          "after": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\09\\09066cba81fe1dc5e75c65d4e36254535c05b122ced01f986b92f0637e8e7a7b"
+        },
+        "compositions/sc03_suit_trunk.html": {
+          "before": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\f3\\f3eeca95a11b3a7c4143883d00de89daa868dd5c66a5aa7e16f6995ec3f9698b",
+          "after": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\e9\\e9b55b568a06850dc4094e581a440b6e177d50fa3e49b9ee8834411080816f1e"
+        },
+        "compositions/sc04_nursery.html": {
+          "before": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\ef\\effe7319c0f8afa4b8a89dc682433526fc929b40153b333c180411541ea00262",
+          "after": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\b7\\b703de2ddb5bf6ea7dd408284cf38788619b5fdcd6f4d3f2ffed2c32f6cb67fb"
+        },
+        "compositions/sc05_title_cards.html": {
+          "before": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\99\\9912f78baa62c3626f5bedc86d560aa264b872f1d7978baebf7ca5cc00b2e9b4",
+          "after": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\b5\\b5b536e3114c109a0b37aaed9c75d736a0dcddfba6454084e55600290c376b83"
+        },
+        "compositions/sc06_doomsday_clock.html": {
+          "before": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\50\\50b474501fe3b1bb77adc6b59862eaad20a7813390e6dc36cb6153c0468a6fb0",
+          "after": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\db\\db3a1c690b4b5f31838a2b83f0a713515cecb536b258189a8f6153d25b94524e"
+        }
+      }
+    },
+    "afd26622-5907-4d7d-87a0-c2e9bde96c30": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797329011624,
+      "endedAt": 1797329011923,
+      "files": {
+        "compositions/sc03_suit_trunk.html": {
+          "before": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\e9\\e9b55b568a06850dc4094e581a440b6e177d50fa3e49b9ee8834411080816f1e",
+          "after": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\f0\\f072d8026a90ee0753b48b64271dc5dc3f42db27d1452841155a8f2828c6587e"
+        },
+        "compositions/sc06_doomsday_clock.html": {
+          "before": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\db\\db3a1c690b4b5f31838a2b83f0a713515cecb536b258189a8f6153d25b94524e",
+          "after": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\ad\\ad6b4594402af8b66540beaacaabd0ce5ffeb8164387804dd9c10832a5b6572f"
+        },
+        "index.html": {
+          "before": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\59\\591cad8d134909955bf796513a6b9537772a863f903f2ba861abce5bdd8a1431",
+          "after": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\f6\\f6a81f5f49216486eb2f9dacf78ec577003cf9fbcf0709e5c6b9cc3c0facc7f6"
+        },
+        "review_frames/contact-sheet.jpg": {
+          "before": null,
+          "after": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\4a\\4ac5469ee16a2fba3cf6cb169dbbdad22ab785227f4a7778b1622ae08b3ab538"
+        },
+        "review_frames/frame-00-at-5s.png": {
+          "before": null,
+          "after": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\1f\\1fb1d8b76f0215f242a0fab55628393879f936b7d93bd2cded61f4bf09a92f92"
+        },
+        "review_frames/frame-01-at-15s.png": {
+          "before": null,
+          "after": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\eb\\eb0adc29f117ae95c1e79ea097e892924e476f940e82fe1a7798c412a97114c1"
+        },
+        "review_frames/frame-02-at-27s.png": {
+          "before": null,
+          "after": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\e0\\e04b3c695896da899d857c863786e05a146999db058d626fd07b7bf23549dc5b"
+        },
+        "review_frames/frame-03-at-40s.png": {
+          "before": null,
+          "after": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\7d\\7d60f5d1900f9e23ffecdb9ecb2588894f58c88c176578f3442ecb8874888537"
+        },
+        "review_frames/frame-04-at-64s.png": {
+          "before": null,
+          "after": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\f9\\f904f6ac4d6fe75e57703a857bbc9211d3e29809c26c940be0400752a98be1e7"
+        },
+        "review_frames/frame-05-at-78s.png": {
+          "before": null,
+          "after": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\f1\\f117e54e04a5184188f47e61eddf78825d23127a0bc122338c80f8182b2a2005"
+        },
+        "review_frames/frame-06-at-83.75s.png": {
+          "before": null,
+          "after": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\7d\\7d9ca7ceccb8cf7ba21c4c0faae97e6a7a342894ba2730c12373fc2b3d65dec3"
+        }
+      }
+    },
+    "f18e9033-a7a9-46f1-bd5c-40c4fd75a59f": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797329104662,
+      "endedAt": 1797329104696,
+      "files": {
+        "review_frames_v2/contact-sheet.jpg": {
+          "before": null,
+          "after": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\1b\\1b1433689ddd772d37262866aa2cd101757037ecba0c06659e16ac6742d35133"
+        },
+        "review_frames_v2/frame-00-at-27s.png": {
+          "before": null,
+          "after": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\dc\\dcf006ccfff89554524d76f33fb30ec760ff7b1cab4bc9f79338427dc587d3e2"
+        },
+        "review_frames_v2/frame-01-at-78s.png": {
+          "before": null,
+          "after": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\5e\\5ebaf83399e3b8cc4ca723c137585e201dfbd63f8566888fea21512b2ee08b94"
+        },
+        "review_frames_v2/frame-02-at-83.75s.png": {
+          "before": null,
+          "after": "C:\\Users\\Pawankumar\\.cache\\hyperframes\\history\\b4a4d544-f04b-4397-ac2e-b444c91f33ea\\blobs\\4b\\4bb867df856f6ec38b10dccb0c2f5404fe330d463f24f2b9fa891371bfde0209"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "90059b9f-2bc9-469b-b39c-6044670c753f"
+    },
+    "revisions": {
+      "fb7c94ff-c704-4e40-9d7d-efa67aa7646f": [
+        {
+          "id": "30ef9729-08be-4dbd-9dda-93be32627d4f",
+          "scope": "project",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797328893413,
+          "contentHash": "19ff02a4f40c25252947c100e904e34cb8d7c9f2da2b1a9d87debff7ab19fbaf",
+          "revision": "fb7c94ff-c704-4e40-9d7d-efa67aa7646f",
+          "inputFingerprint": "e68ea302a50e155e2e7a02b776880961ace3703e0f530f954091f046b5edfaee",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "dc222d30-7456-43f1-b480-11e4d7bd389f"
+        }
+      ],
+      "afd26622-5907-4d7d-87a0-c2e9bde96c30": [
+        {
+          "id": "b392e502-69d7-419c-bb48-cc0bbdd42055",
+          "scope": "project",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797329029582,
+          "contentHash": "1505f51afd2cf227eb7a45640154a3d4819a42df18539462909bf30b5980f6c4",
+          "revision": "afd26622-5907-4d7d-87a0-c2e9bde96c30",
+          "inputFingerprint": "50e3009efa91a5f24731e8de9df9d6e0df636e9af6d9f300b580984f41fb8034",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "dc222d30-7456-43f1-b480-11e4d7bd389f"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "90059b9f-2bc9-469b-b39c-6044670c753f",
+        "scope": "project",
+        "report": "C:\\Users\\Pawankumar\\Premium\\Antigravity Video Editing\\avengers-doomsday-cartoon\\chapter_01_steve\\.hyperframes\\artifacts\\checks\\90059b9f-2bc9-469b-b39c-6044670c753f.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": true,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1797328717351,
+        "contentHash": "8c35f37a9f0f667d0033b817cf27525d0cc585e1560874d9e930305ad423be63",
+        "revision": null,
+        "inputFingerprint": "0c7a342475aa3b3923a02d4a41d44b1e31d2669515e6c8bce36e643252cc65ec",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "38b8c47a-7a71-4980-a773-5f7179806f37-2"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "33959a1e-8b66-49ab-a33f-426378234ee1-0",
+        "image": "C:\\Users\\Pawankumar\\Premium\\Antigravity Video Editing\\avengers-doomsday-cartoon\\chapter_01_steve\\review_frames\\frame-00-at-5s.png",
+        "time": 5,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797328904486,
+        "contentHash": "1fb1d8b76f0215f242a0fab55628393879f936b7d93bd2cded61f4bf09a92f92",
+        "revision": null,
+        "inputFingerprint": "e68ea302a50e155e2e7a02b776880961ace3703e0f530f954091f046b5edfaee",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "33959a1e-8b66-49ab-a33f-426378234ee1-1",
+        "image": "C:\\Users\\Pawankumar\\Premium\\Antigravity Video Editing\\avengers-doomsday-cartoon\\chapter_01_steve\\review_frames\\frame-01-at-15s.png",
+        "time": 15,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797328904486,
+        "contentHash": "eb0adc29f117ae95c1e79ea097e892924e476f940e82fe1a7798c412a97114c1",
+        "revision": null,
+        "inputFingerprint": "e68ea302a50e155e2e7a02b776880961ace3703e0f530f954091f046b5edfaee",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "33959a1e-8b66-49ab-a33f-426378234ee1-2",
+        "image": "C:\\Users\\Pawankumar\\Premium\\Antigravity Video Editing\\avengers-doomsday-cartoon\\chapter_01_steve\\review_frames\\frame-02-at-27s.png",
+        "time": 27,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797328904487,
+        "contentHash": "e04b3c695896da899d857c863786e05a146999db058d626fd07b7bf23549dc5b",
+        "revision": null,
+        "inputFingerprint": "e68ea302a50e155e2e7a02b776880961ace3703e0f530f954091f046b5edfaee",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "33959a1e-8b66-49ab-a33f-426378234ee1-3",
+        "image": "C:\\Users\\Pawankumar\\Premium\\Antigravity Video Editing\\avengers-doomsday-cartoon\\chapter_01_steve\\review_frames\\frame-03-at-40s.png",
+        "time": 40,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797328904487,
+        "contentHash": "7d60f5d1900f9e23ffecdb9ecb2588894f58c88c176578f3442ecb8874888537",
+        "revision": null,
+        "inputFingerprint": "e68ea302a50e155e2e7a02b776880961ace3703e0f530f954091f046b5edfaee",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "33959a1e-8b66-49ab-a33f-426378234ee1-4",
+        "image": "C:\\Users\\Pawankumar\\Premium\\Antigravity Video Editing\\avengers-doomsday-cartoon\\chapter_01_steve\\review_frames\\frame-04-at-64s.png",
+        "time": 64,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797328904487,
+        "contentHash": "f904f6ac4d6fe75e57703a857bbc9211d3e29809c26c940be0400752a98be1e7",
+        "revision": null,
+        "inputFingerprint": "e68ea302a50e155e2e7a02b776880961ace3703e0f530f954091f046b5edfaee",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "33959a1e-8b66-49ab-a33f-426378234ee1-5",
+        "image": "C:\\Users\\Pawankumar\\Premium\\Antigravity Video Editing\\avengers-doomsday-cartoon\\chapter_01_steve\\review_frames\\frame-05-at-78s.png",
+        "time": 78,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797328904487,
+        "contentHash": "f117e54e04a5184188f47e61eddf78825d23127a0bc122338c80f8182b2a2005",
+        "revision": null,
+        "inputFingerprint": "e68ea302a50e155e2e7a02b776880961ace3703e0f530f954091f046b5edfaee",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "33959a1e-8b66-49ab-a33f-426378234ee1-6",
+        "image": "C:\\Users\\Pawankumar\\Premium\\Antigravity Video Editing\\avengers-doomsday-cartoon\\chapter_01_steve\\review_frames\\frame-06-at-83.75s.png",
+        "time": 83.75,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797328904488,
+        "contentHash": "7d9ca7ceccb8cf7ba21c4c0faae97e6a7a342894ba2730c12373fc2b3d65dec3",
+        "revision": null,
+        "inputFingerprint": "e68ea302a50e155e2e7a02b776880961ace3703e0f530f954091f046b5edfaee",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "38b8c47a-7a71-4980-a773-5f7179806f37-0",
+        "image": "C:\\Users\\Pawankumar\\Premium\\Antigravity Video Editing\\avengers-doomsday-cartoon\\chapter_01_steve\\review_frames_v2\\frame-00-at-27s.png",
+        "time": 27,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797329037626,
+        "contentHash": "dcf006ccfff89554524d76f33fb30ec760ff7b1cab4bc9f79338427dc587d3e2",
+        "revision": null,
+        "inputFingerprint": "50e3009efa91a5f24731e8de9df9d6e0df636e9af6d9f300b580984f41fb8034",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "38b8c47a-7a71-4980-a773-5f7179806f37-1",
+        "image": "C:\\Users\\Pawankumar\\Premium\\Antigravity Video Editing\\avengers-doomsday-cartoon\\chapter_01_steve\\review_frames_v2\\frame-01-at-78s.png",
+        "time": 78,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797329037627,
+        "contentHash": "5ebaf83399e3b8cc4ca723c137585e201dfbd63f8566888fea21512b2ee08b94",
+        "revision": null,
+        "inputFingerprint": "50e3009efa91a5f24731e8de9df9d6e0df636e9af6d9f300b580984f41fb8034",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "38b8c47a-7a71-4980-a773-5f7179806f37-2",
+        "image": "C:\\Users\\Pawankumar\\Premium\\Antigravity Video Editing\\avengers-doomsday-cartoon\\chapter_01_steve\\review_frames_v2\\frame-02-at-83.75s.png",
+        "time": 83.75,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797329037628,
+        "contentHash": "4bb867df856f6ec38b10dccb0c2f5404fe330d463f24f2b9fa891371bfde0209",
+        "revision": null,
+        "inputFingerprint": "50e3009efa91a5f24731e8de9df9d6e0df636e9af6d9f300b580984f41fb8034",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "dc222d30-7456-43f1-b480-11e4d7bd389f",
+      "completedAt": 1797329208033,
+      "output": "C:\\Users\\Pawankumar\\Premium\\Antigravity Video Editing\\avengers-doomsday-cartoon\\chapter_01_steve.mp4",
+      "status": "completed",
+      "revision": "f18e9033-a7a9-46f1-bd5c-40c4fd75a59f"
+    },
+    "retainedRevisions": [
+      "f18e9033-a7a9-46f1-bd5c-40c4fd75a59f"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

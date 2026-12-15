@@ -1,0 +1,79 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #0d120a;
+      overflow: hidden;
+      font-family: 'Outfit', sans-serif;
+    }
+    .ch2-cam {
+      position: absolute;
+      inset: -34px;
+      transform-origin: 62% 68%;
+    }
+    .ch2-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .ch2-flash {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 10%, rgba(186, 230, 253, 0.55) 0%, transparent 70%);
+      opacity: 0;
+      pointer-events: none;
+    }
+    .ch2-q {
+      position: absolute;
+      left: 1170px;
+      top: 520px;
+      background: #fffbeb;
+      color: #1c1917;
+      border: 4px solid #1c1917;
+      border-radius: 24px;
+      padding: 10px 22px;
+      font-size: 32px;
+      font-weight: 900;
+      box-shadow: 0 8px 0 #1c1917;
+      opacity: 0;
+    }
+  </style>
+
+  <div id="root" data-composition-id="ch2_sc01" data-width="1920" data-height="1080">
+    <div id="ch2-sc01-scene" class="clip" data-start="0" data-duration="19" style="position:absolute; inset:0;">
+      <div id="ch2-sc01-cam" class="ch2-cam" data-layout-allow-overflow>
+        <img class="ch2-img" src="assets/images/ch2_sc01_forest.jpg" alt="Sunlit Forest" />
+      </div>
+      <div id="ch2-sc01-flash" class="ch2-flash"></div>
+      <div id="ch2-sc01-q" class="ch2-q">Wait... thunder in clear skies?!</div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#ch2-sc01-scene", { opacity: 0 }, { opacity: 1, duration: 0.9, ease: "power2.out" }, 0);
+    tl.fromTo(
+      "#ch2-sc01-cam",
+      { scale: 1.0, x: 0, y: -24 },
+      { scale: 1.15, x: -24, y: 12, duration: 19, ease: "power1.inOut" },
+      0
+    );
+
+    tl.fromTo("#ch2-sc01-flash", { opacity: 0 }, { opacity: 0.85, duration: 0.12 }, 13.8);
+    tl.fromTo("#ch2-sc01-flash", { opacity: 0.85 }, { opacity: 0, duration: 0.4, immediateRender: false }, 13.95);
+
+    tl.fromTo(
+      "#ch2-sc01-q",
+      { opacity: 0, scale: 0.5 },
+      { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" },
+      14.3
+    );
+    tl.fromTo("#ch2-sc01-q", { opacity: 1 }, { opacity: 0, duration: 0.3, immediateRender: false }, 18.0);
+    tl.fromTo("#ch2-sc01-scene", { opacity: 1 }, { opacity: 0, duration: 0.5, ease: "power2.in", immediateRender: false }, 18.5);
+
+    window.__timelines["ch2_sc01"] = tl;
+  </script>
+</template>

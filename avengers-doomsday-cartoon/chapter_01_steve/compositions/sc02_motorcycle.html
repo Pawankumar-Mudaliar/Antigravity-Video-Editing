@@ -1,0 +1,90 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #120d08;
+      overflow: hidden;
+      font-family: 'Outfit', sans-serif;
+    }
+    .sc02-cam {
+      position: absolute;
+      inset: -30px;
+      transform-origin: 58% 36%;
+    }
+    .sc02-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .sc02-bubble {
+      position: absolute;
+      left: 1220px;
+      top: 120px;
+      background: #fffbeb;
+      color: #1c1917;
+      border: 5px solid #1c1917;
+      border-radius: 34px;
+      padding: 20px 30px;
+      font-size: 32px;
+      font-weight: 800;
+      box-shadow: 0 12px 0 #1c1917;
+      opacity: 0;
+      transform-origin: 20% 100%;
+      max-width: 440px;
+      line-height: 1.2;
+    }
+    .sc02-bubble::after {
+      content: "";
+      position: absolute;
+      left: 38px;
+      bottom: -24px;
+      width: 26px;
+      height: 26px;
+      background: #fffbeb;
+      border-right: 5px solid #1c1917;
+      border-bottom: 5px solid #1c1917;
+      transform: rotate(45deg);
+    }
+  </style>
+
+  <div id="root" data-composition-id="sc02" data-width="1920" data-height="1080">
+    <div id="sc02-scene" class="clip" data-start="0" data-duration="8.1" style="position:absolute; inset:0;">
+      <div id="sc02-cam" class="sc02-cam">
+        <img class="sc02-img" src="assets/images/sc02_steve_motorcycle.jpg" alt="Steve Motorcycle" />
+      </div>
+
+      <div id="sc02-bubble" class="sc02-bubble">
+        Wait... did I forget the groceries again?
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#sc02-scene", { opacity: 0 }, { opacity: 1, duration: 0.35, ease: "power2.out" }, 0);
+    tl.fromTo(
+      "#sc02-cam",
+      { scale: 1.0, x: -24, y: 10 },
+      { scale: 1.14, x: 10, y: -12, duration: 8.1, ease: "power1.inOut" },
+      0
+    );
+    tl.fromTo(
+      "#sc02-bubble",
+      { opacity: 0, scale: 0.4, y: 20 },
+      { opacity: 1, scale: 1, y: 0, duration: 0.4, ease: "back.out(2.1)" },
+      3.1
+    );
+    tl.fromTo(
+      "#sc02-bubble",
+      { opacity: 1, scale: 1 },
+      { opacity: 0, scale: 0.85, duration: 0.25, ease: "power2.in", immediateRender: false },
+      7.2
+    );
+    tl.fromTo("#sc02-scene", { opacity: 1 }, { opacity: 0, duration: 0.35, ease: "power2.in", immediateRender: false }, 7.75);
+
+    window.__timelines["sc02"] = tl;
+  </script>
+</template>

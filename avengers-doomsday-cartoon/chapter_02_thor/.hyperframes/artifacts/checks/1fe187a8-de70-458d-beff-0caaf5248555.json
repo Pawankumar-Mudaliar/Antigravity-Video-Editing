@@ -1,0 +1,253 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 6
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 80,
+    "samples": [
+      4.444,
+      13.333,
+      22.222,
+      31.111,
+      40,
+      48.889,
+      57.778,
+      66.667,
+      75.556,
+      79.967
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      4.444,
+      22.222,
+      40,
+      57.778,
+      75.556
+    ],
+    "checked": 4,
+    "passed": 4
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 5 text elements stay under it for 0.5 s or more, the smallest \"MONTHS\" at 15 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "MONTHS",
+        "selector": "#ch2-c-clock > div:nth-of-type(1) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc05_clock.html",
+        "bbox": {
+          "x": 413.05,
+          "y": 588.5,
+          "width": 91.33,
+          "height": 19
+        },
+        "time": 70.25,
+        "times": [
+          70.25,
+          70.25,
+          70.25,
+          70.25,
+          70.25
+        ],
+        "fontPx": 15,
+        "floorPx": 28,
+        "seconds": 9.35,
+        "elements": [
+          {
+            "selector": "#ch2-c-clock > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "MONTHS",
+            "fontPx": 15,
+            "time": 70.25,
+            "seconds": 9.35
+          },
+          {
+            "selector": "#ch2-c-clock > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "DAYS",
+            "fontPx": 15,
+            "time": 70.25,
+            "seconds": 9.35
+          },
+          {
+            "selector": "#ch2-c-clock > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "HOURS",
+            "fontPx": 15,
+            "time": 70.25,
+            "seconds": 9.35
+          },
+          {
+            "selector": "#ch2-c-clock > div:nth-of-type(7) > div:nth-of-type(2)",
+            "text": "MINUTES",
+            "fontPx": 15,
+            "time": 70.25,
+            "seconds": 9.35
+          },
+          {
+            "selector": "#ch2-c-clock > div:nth-of-type(9) > div:nth-of-type(2)",
+            "text": "SECONDS",
+            "fontPx": 15,
+            "time": 70.25,
+            "seconds": 9.35
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"50\" (1 word) is on screen 0.50 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "50",
+        "selector": "#c2-50",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc05_clock.html",
+        "bbox": {
+          "x": 1408.64,
+          "y": 459.5,
+          "width": 105.26999999999998,
+          "height": 127
+        },
+        "time": 79.007,
+        "words": 1,
+        "seconds": 0.501,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 78.664,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 78.798,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 78.932,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 79.065,
+            "opacity": 1,
+            "heightPx": 127
+          },
+          {
+            "time": 79.199,
+            "opacity": 1,
+            "heightPx": 127
+          },
+          {
+            "time": 79.332,
+            "opacity": 1,
+            "heightPx": 127
+          },
+          {
+            "time": 79.466,
+            "opacity": 0.57,
+            "heightPx": 127
+          },
+          {
+            "time": 79.599,
+            "opacity": 0.32,
+            "heightPx": 127
+          },
+          {
+            "time": 79.733,
+            "opacity": 0.14,
+            "heightPx": 127
+          },
+          {
+            "time": 79.866,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.134,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

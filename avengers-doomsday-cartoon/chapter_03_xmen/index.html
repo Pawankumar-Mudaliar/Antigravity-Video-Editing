@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-resolution="landscape">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="60" data-fps="24" data-width="1920" data-height="1080">
+      <div id="ch3_sc01" data-composition-id="ch3_sc01" data-composition-src="compositions/sc01_mansion.html" data-start="0" data-duration="12" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="ch3_sc02" data-composition-id="ch3_sc02" data-composition-src="compositions/sc02_library.html" data-start="12" data-duration="8" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="ch3_sc03" data-composition-id="ch3_sc03" data-composition-src="compositions/sc03_chess.html" data-start="20" data-duration="16" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="ch3_sc04" data-composition-id="ch3_sc04" data-composition-src="compositions/sc04_cyclops.html" data-start="36" data-duration="6.5" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="ch3_sc05" data-composition-id="ch3_sc05" data-composition-src="compositions/sc05_titles_clock.html" data-start="42.5" data-duration="17.5" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+
+      <!-- Music Bed (Track 1) -->
+      <audio id="aud-ch3-str1" class="clip" src="assets/audio/dramatic_strings_bed.mp3" data-start="0.4" data-duration="22" data-track-index="1" data-volume="0.2" data-fade-in="1.0" data-fade-out="1.8"></audio>
+      <audio id="aud-ch3-str2" class="clip" src="assets/audio/dramatic_strings_bed.mp3" data-start="22.4" data-duration="20" data-track-index="1" data-volume="0.2" data-fade-in="1.0" data-fade-out="2.0"></audio>
+
+      <!-- Voices (Track 2) -->
+      <audio id="aud-ch3-mag1" class="clip" src="assets/audio/magneto_vo1.mp3" data-start="2.0" data-duration="4.38" data-track-index="2" data-volume="1"></audio>
+      <audio id="aud-ch3-mag2" class="clip" src="assets/audio/magneto_chess.mp3" data-start="20.8" data-duration="5.93" data-track-index="2" data-volume="1"></audio>
+      <audio id="aud-ch3-xav" class="clip" src="assets/audio/xavier_line.mp3" data-start="27.5" data-duration="4.32" data-track-index="2" data-volume="1"></audio>
+      <audio id="aud-ch3-cyc" class="clip" src="assets/audio/cyclops_line.mp3" data-start="36.2" data-duration="2" data-track-index="2" data-volume="1"></audio>
+
+      <!-- SFX (Tracks 3 & 4) -->
+      <audio id="aud-ch3-blast" class="clip" src="assets/audio/optic_blast.mp3" data-start="37.6" data-duration="4" data-track-index="3" data-volume="0.9"></audio>
+      <audio id="aud-ch3-whoosh" class="clip" src="assets/audio/whoosh-cinematic.mp3" data-start="42.5" data-duration="5.54" data-track-index="3" data-volume="0.5"></audio>
+      <audio id="aud-ch3-hit" class="clip" src="assets/audio/impact-bass-1.mp3" data-start="49.9" data-duration="2.12" data-track-index="3" data-volume="0.8"></audio>
+      <audio id="aud-ch3-clock" class="clip" src="assets/audio/clock_ticks.mp3" data-start="50" data-duration="10" data-track-index="4" data-volume="0.85" data-fade-out="0.8"></audio>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

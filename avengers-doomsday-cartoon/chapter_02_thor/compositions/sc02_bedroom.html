@@ -1,0 +1,163 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #07111f;
+      overflow: hidden;
+      font-family: 'Montserrat', sans-serif;
+    }
+    .room-bg {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, #0b1930 0%, #112240 68%, #1e293b 100%);
+    }
+    .room-floor {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 240px;
+      background: repeating-linear-gradient(180deg, #1f2937 0px, #1f2937 44px, #0f172a 44px, #0f172a 48px);
+      border-top: 6px solid #090d16;
+    }
+    .room-window {
+      position: absolute;
+      left: 170px;
+      top: 110px;
+      width: 280px;
+      height: 360px;
+      background: linear-gradient(180deg, #1e3a8a 0%, #3b82f6 100%);
+      border: 14px solid #334155;
+      box-shadow: 0 0 80px rgba(59, 130, 246, 0.32);
+    }
+    .room-doorframe {
+      position: absolute;
+      right: 120px;
+      top: 60px;
+      bottom: 240px;
+      width: 340px;
+      border-left: 24px solid #334155;
+      border-top: 24px solid #334155;
+      border-right: 24px solid #334155;
+      background: rgba(2, 6, 23, 0.55);
+    }
+    .thor-sprite {
+      position: absolute;
+      right: 210px;
+      bottom: 185px;
+      width: 520px;
+      height: auto;
+      transform-origin: 50% 80%;
+    }
+    .bonk-star {
+      position: absolute;
+      right: 420px;
+      top: 150px;
+      background: #facc15;
+      color: #1c1917;
+      border: 5px solid #1c1917;
+      border-radius: 24px;
+      padding: 12px 24px;
+      font-size: 34px;
+      font-weight: 900;
+      transform: rotate(-10deg);
+      opacity: 0;
+    }
+    .sc02-sub-box {
+      position: absolute;
+      left: 220px;
+      right: 220px;
+      bottom: 84px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .sc02-sub {
+      background: rgba(12, 10, 9, 0.84);
+      border: 2px solid rgba(96, 165, 250, 0.5);
+      border-radius: 16px;
+      padding: 16px 30px;
+      color: #f8fafc;
+      font-size: 34px;
+      font-weight: 700;
+      text-align: center;
+      line-height: 1.32;
+      opacity: 0;
+    }
+    .sc02-tag {
+      color: #60a5fa;
+      font-weight: 800;
+      margin-right: 10px;
+    }
+  </style>
+
+  <div id="root" data-composition-id="ch2_sc02" data-width="1920" data-height="1080">
+    <div id="ch2-sc02-scene" class="clip" data-start="0" data-duration="14" style="position:absolute; inset:0;">
+      <div class="room-bg"></div>
+      <div class="room-floor"></div>
+      <div class="room-window"></div>
+      <div class="room-doorframe"></div>
+
+      <!-- Sleeping Daughter Love in Bed -->
+      <svg style="position:absolute; left:150px; bottom:210px; width:740px; height:400px;" viewBox="0 0 740 400" fill="none">
+        <rect x="40" y="130" width="44" height="260" rx="10" fill="#475569" stroke="#0f172a" stroke-width="6" />
+        <rect x="650" y="185" width="40" height="205" rx="10" fill="#475569" stroke="#0f172a" stroke-width="6" />
+        <rect x="60" y="240" width="610" height="108" rx="14" fill="#334155" stroke="#0f172a" stroke-width="6" />
+        <!-- Pillow & Sleeping Child -->
+        <ellipse cx="165" cy="222" rx="74" ry="34" fill="#e2e8f0" stroke="#0f172a" stroke-width="5" />
+        <circle cx="170" cy="200" r="46" fill="#fed7aa" stroke="#0f172a" stroke-width="5" />
+        <path d="M132 184 Q172 146 212 186 Q190 166 150 172 Z" fill="#7c2d12" stroke="#0f172a" stroke-width="4" />
+        <path d="M150 202 Q158 208 166 202 M182 202 Q190 208 198 202" stroke="#0f172a" stroke-width="4" stroke-linecap="round" />
+        <!-- Blanket -->
+        <path d="M210 210 Q420 185 654 226 L654 280 L190 280 Z" fill="#1d4ed8" stroke="#0f172a" stroke-width="6" />
+      </svg>
+
+      <!-- CHAR_002 Thor Tiptoeing -->
+      <img id="ch2-thor-tiptoe" class="thor-sprite" src="assets/images/CHAR_002_thor_cutout.png" alt="Thor" />
+
+      <div id="ch2-bonk" class="bonk-star">*BONK!*</div>
+
+      <div class="sc02-sub-box">
+        <div id="ch2-sub1" class="sc02-sub">
+          <span class="sc02-tag">THOR (VO):</span>Father... all my life I have answered every cosmic call... mostly because nobody else checks their voicemail.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#ch2-sc02-scene", { opacity: 0 }, { opacity: 1, duration: 0.45 }, 0);
+    tl.fromTo(
+      "#ch2-thor-tiptoe",
+      { x: 160, y: 20, scale: 0.94, rotation: -3 },
+      { x: -110, y: 0, scale: 1.0, rotation: 2, duration: 3.8, ease: "power1.out" },
+      0
+    );
+    // Helmet bonk recoil
+    tl.fromTo(
+      "#ch2-thor-tiptoe",
+      { x: -110, rotation: 2 },
+      { x: -88, rotation: -6, duration: 0.2, ease: "power2.out", immediateRender: false },
+      3.8
+    );
+    tl.fromTo(
+      "#ch2-thor-tiptoe",
+      { x: -88, rotation: -6 },
+      { x: -240, rotation: 0, duration: 6.5, ease: "power1.inOut", immediateRender: false },
+      4.5
+    );
+
+    tl.fromTo("#ch2-bonk", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2.2)" }, 3.8);
+    tl.fromTo("#ch2-bonk", { opacity: 1 }, { opacity: 0, duration: 0.3, immediateRender: false }, 5.4);
+
+    tl.fromTo("#ch2-sub1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3 }, 4.6);
+    tl.fromTo("#ch2-sub1", { opacity: 1 }, { opacity: 0, duration: 0.3, immediateRender: false }, 12.6);
+
+    tl.fromTo("#ch2-sc02-scene", { opacity: 1 }, { opacity: 0, duration: 0.45, immediateRender: false }, 13.55);
+
+    window.__timelines["ch2_sc02"] = tl;
+  </script>
+</template>

@@ -1,0 +1,111 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #030405;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Montserrat', sans-serif;
+      overflow: hidden;
+    }
+    .sc05-bg-glow {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 50%, rgba(34, 197, 94, 0.14) 0%, rgba(0, 0, 0, 0) 62%);
+      opacity: 0;
+    }
+    .sc05-stage {
+      position: relative;
+      width: 1500px;
+      height: 420px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .sc05-line-main {
+      font-size: 54px;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      color: #eef2f6;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .sc05-line-sub {
+      margin-top: 26px;
+      font-size: 30px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: #facc15;
+      text-transform: uppercase;
+      opacity: 0;
+    }
+    .sc05-line-doom {
+      margin-top: 28px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 74px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      color: #a7f3d0;
+      text-shadow: 0 0 28px rgba(34, 197, 94, 0.65);
+      text-transform: uppercase;
+      opacity: 0;
+    }
+  </style>
+
+  <div id="root" data-composition-id="sc05" data-width="1920" data-height="1080">
+    <div id="sc05-glow" class="sc05-bg-glow"></div>
+    <div id="sc05-wrap" class="clip sc05-stage" data-start="0" data-duration="14">
+      <div id="sc05-name" class="sc05-line-main">
+        <span id="sc05-steve">STEVE ROGERS</span><span id="sc05-will"> WILL RETURN</span>
+      </div>
+      <div id="sc05-joke" class="sc05-line-sub">(IF HE FINDS A BABYSITTER)</div>
+      <div id="sc05-doom" class="sc05-line-doom">IN AVENGERS: DOOMSDAY</div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#sc05-steve", { opacity: 0 }, { opacity: 1, duration: 0.9, ease: "power2.out" }, 0.4);
+    tl.fromTo("#sc05-will", { opacity: 0 }, { opacity: 1, duration: 0.9, ease: "power2.out" }, 3.2);
+
+    tl.fromTo(
+      "#sc05-joke",
+      { opacity: 0, y: 18, scale: 0.9 },
+      { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.9)" },
+      6.4
+    );
+    tl.fromTo(
+      "#sc05-joke",
+      { opacity: 1, x: 0 },
+      { opacity: 0, x: -30, duration: 0.2, ease: "power2.in", immediateRender: false },
+      9.4
+    );
+
+    tl.fromTo(
+      "#sc05-glow",
+      { opacity: 0 },
+      { opacity: 1, duration: 1.2, ease: "power2.out" },
+      9.6
+    );
+    tl.fromTo(
+      "#sc05-doom",
+      { opacity: 0, scale: 0.9 },
+      { opacity: 1, scale: 1, duration: 0.9, ease: "power3.out" },
+      9.7
+    );
+    tl.fromTo(
+      "#sc05-wrap",
+      { opacity: 1 },
+      { opacity: 0, duration: 0.7, ease: "power2.in" },
+      13.2
+    );
+
+    window.__timelines["sc05"] = tl;
+  </script>
+</template>

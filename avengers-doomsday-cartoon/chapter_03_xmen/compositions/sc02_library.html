@@ -1,0 +1,55 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #0d0a08;
+      overflow: hidden;
+      font-family: 'Outfit', sans-serif;
+    }
+    .ch3-lib-cam {
+      position: absolute;
+      inset: -28px;
+      transform-origin: 48% 36%;
+    }
+    .ch3-lib-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .ch3-beast-bubble {
+      position: absolute;
+      left: 1120px;
+      top: 150px;
+      background: #fffbeb;
+      color: #1c1917;
+      border: 5px solid #1c1917;
+      border-radius: 30px;
+      padding: 18px 28px;
+      font-size: 32px;
+      font-weight: 800;
+      box-shadow: 0 10px 0 #1c1917;
+      opacity: 0;
+    }
+  </style>
+
+  <div id="root" data-composition-id="ch3_sc02" data-width="1920" data-height="1080">
+    <div id="ch3-sc02-scene" class="clip" data-start="0" data-duration="8" style="position:absolute; inset:0;">
+      <div id="ch3-lib-cam" class="ch3-lib-cam" data-layout-allow-overflow>
+        <img class="ch3-lib-img" src="assets/images/ch3_sc02_beast_library.jpg" alt="Beast in Library" />
+      </div>
+      <div id="ch3-beast-bubble" class="ch3-beast-bubble">*sweeps quietly*</div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ch3-sc02-scene", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0);
+    tl.fromTo("#ch3-lib-cam", { scale: 1.0, x: -16 }, { scale: 1.12, x: 16, duration: 8, ease: "power1.inOut" }, 0);
+    tl.fromTo("#ch3-beast-bubble", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, 2.2);
+    tl.fromTo("#ch3-beast-bubble", { opacity: 1 }, { opacity: 0, duration: 0.25, immediateRender: false }, 6.8);
+    tl.fromTo("#ch3-sc02-scene", { opacity: 1 }, { opacity: 0, duration: 0.4, immediateRender: false }, 7.6);
+    window.__timelines["ch3_sc02"] = tl;
+  </script>
+</template>

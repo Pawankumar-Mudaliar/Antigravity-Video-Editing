@@ -1,0 +1,85 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #030405;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Montserrat', sans-serif;
+      overflow: hidden;
+    }
+    .ch2-t-glow {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 50%, rgba(56, 189, 248, 0.16) 0%, transparent 62%);
+      opacity: 0;
+    }
+    .ch2-t-stage {
+      position: relative;
+      width: 1500px;
+      height: 420px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .ch2-t-main {
+      font-size: 56px;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      color: #eef2f6;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .ch2-t-sub {
+      margin-top: 26px;
+      font-size: 30px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: #facc15;
+      text-transform: uppercase;
+      opacity: 0;
+    }
+    .ch2-t-doom {
+      margin-top: 28px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 74px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      color: #a7f3d0;
+      text-shadow: 0 0 28px rgba(34, 197, 94, 0.65);
+      text-transform: uppercase;
+      opacity: 0;
+    }
+  </style>
+
+  <div id="root" data-composition-id="ch2_sc04" data-width="1920" data-height="1080">
+    <div id="ch2-t-glow" class="ch2-t-glow"></div>
+    <div id="ch2-t-wrap" class="clip ch2-t-stage" data-start="0" data-duration="13.5">
+      <div class="ch2-t-main">
+        <span id="ch2-thor-name">THOR</span><span id="ch2-thor-will"> WILL RETURN</span>
+      </div>
+      <div id="ch2-thor-joke" class="ch2-t-sub">(WITH SNACK PACKS &amp; IBUPROFEN)</div>
+      <div id="ch2-thor-doom" class="ch2-t-doom">IN AVENGERS: DOOMSDAY</div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#ch2-thor-name", { opacity: 0 }, { opacity: 1, duration: 0.85 }, 0.4);
+    tl.fromTo("#ch2-thor-will", { opacity: 0 }, { opacity: 1, duration: 0.85 }, 3.0);
+    tl.fromTo("#ch2-thor-joke", { opacity: 0, scale: 0.88, y: 16 }, { opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(2)" }, 6.0);
+    tl.fromTo("#ch2-thor-joke", { opacity: 1 }, { opacity: 0, duration: 0.22, immediateRender: false }, 8.9);
+
+    tl.fromTo("#ch2-t-glow", { opacity: 0 }, { opacity: 1, duration: 1.0 }, 9.1);
+    tl.fromTo("#ch2-thor-doom", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.85, ease: "power3.out" }, 9.2);
+    tl.fromTo("#ch2-t-wrap", { opacity: 1 }, { opacity: 0, duration: 0.65, immediateRender: false }, 12.8);
+
+    window.__timelines["ch2_sc04"] = tl;
+  </script>
+</template>
